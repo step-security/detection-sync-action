@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "runreveal/detection-sync-action",
+    "synced_tag": "v2.1.0",
+    "synced_commit": "761a9a992eda1735956773fe636f125569f4b14f",
+    "archived": false
+  }
+}
